@@ -1,6 +1,6 @@
 # Devansh Singh
 
-First-year B.Tech Computer Science and Engineering student at SRM Institute of Science and Technology, Kattankulathur. I build Discord automation, small developer tools, and apps that work offline. I’m currently learning backend development and looking for ways to contribute to open-source projects.
+I’m a first-year B.Tech Computer Science and Engineering student at SRMIST, Kattankulathur. I’m learning backend development through Discord automation and building developer tools, including an open-source npm library for Discord voice channel statuses.
 
 ## Selected projects
 
