@@ -1,83 +1,24 @@
-<div align="center">
+# Devansh Singh
 
-![failed to load 😭😭](Welcome.png)
+First-year B.Tech Computer Science and Engineering student at SRM Institute of Science and Technology, Kattankulathur. I build Discord automation, small developer tools, and apps that work offline. I’m currently learning backend development and looking for ways to contribute to open-source projects.
 
-# 👋 Hello, I'm Devu
+## Selected projects
 
-## 📍 About Me
+- **[Digital Archive](https://github.com/devuuuxd/digital-archive)** · React Native, TypeScript, SQLite  
+  Offline Android file manager. It stores file metadata and tags locally and uses SHA-256 hashes to catch duplicates during import.
+- **[VibeSync](https://github.com/devuuuxd/VibeSync)** · Node.js, Discord.js  
+  A reusable library for setting and clearing Discord voice channel statuses through the Discord API. The repository includes integration examples and Jest tests. Published as [`vibesync` on npm](https://www.npmjs.com/package/vibesync).
+- **[YouTube Subscriber Verifier](https://github.com/devuuuxd/Youtube-Subscriber-Verfier)** · Node.js, Discord.js, Tesseract.js, Sharp  
+  A Discord bot that reads uploaded screenshots and can assign a role when OCR finds a configured channel name or keyword. The check relies on screenshot text, so it cannot confirm a subscription through YouTube.
+- **[Qcode Studio](https://github.com/devuuuxd/Qcode-studio)** · React, TypeScript  
+  A browser-based QR toolkit with camera scanning, a local library, and batch export. [Live demo](https://qcode-studio.vercel.app/)
 
-My name is **Devansh**. I am 17.
+## Experience and skills
 
-I use GitHub to store and share code.  
-Most repositories here are written in **JavaScript**, with some use of **HTML**, and **CSS**.
+- **Freelance development.** I’ve built custom Discord bots for Fiverr clients, including moderation, role management, and server logging.
+- **Project stack.** JavaScript, TypeScript, Node.js, Discord.js, React, React Native, and SQLite.
+- **Programming practice.** [Python](https://github.com/devuuuxd/Practice-Questions) and [C](https://github.com/devuuuxd/c-practice).
 
-I have also completed small paid coding tasks outside GitHub, including work done through platforms such as Fiverr.
+## Connect
 
-This profile contains projects I have uploaded over time.  
-Some repositories are experiments, some are incomplete, and others are functional.
-
----
-
-## 🚀 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,html,css,nodejs,cpp,c,mongodb,mysql,git&theme=dark" />
-</p>
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img
-    src="https://github-readme-stats-fast.vercel.app/api?username=devuuuxd&show_icons=true&theme=dark"
-    width="420"
-  />
-  <img
-    src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=devuuuxd&theme=dark"
-    width="420"
-  />
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<img
-  src="https://streak-stats.demolab.com/?user=devuuuxd&theme=dark"
-  width="860"
-/>
-
----
-
-## 📊 Activity Summary
-
-<img
-  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=devuuuxd&theme=dark"
-  width="860"
-/>
-
----
-
-## 🧳 Profile Views
-
-<img
-  src="https://komarev.com/ghpvc/?username=devuuuxd&style=flat-square&color=blue"
-/>
-
----
-
-## 💬 Links
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/devuuuxd)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/devanshhhh/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube)](https://youtube.com/@devuuuu_xd)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord)](https://discord.com/users/1219568207719960578)
-
----
-
-<img
-  src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark"
-/>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/devanshhhh/) · [Portfolio](https://devuuuxd.github.io/portfolio/)
